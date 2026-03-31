@@ -1,0 +1,5 @@
+{
+  "name": "QuickDash",
+  "description": "A lightning-fast 10-minute grocery delivery application inspired by Zepto.",
+  "requestFramePermissions": ["geolocation"]
+}
